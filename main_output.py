@@ -1,6 +1,5 @@
 # main_output.py
 
-# This dictionary mimics the exact raw text outputs your live collector 
 # will fetch from a Cisco node when running the required show and ping commands.
 output = {
     # 1. CPU Load
