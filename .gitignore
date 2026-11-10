@@ -1,0 +1,15 @@
+# Security
+.env
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Logs
+*.log
+
+# OS cruft
+.DS_Store
